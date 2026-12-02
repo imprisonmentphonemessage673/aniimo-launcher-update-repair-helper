@@ -1,6 +1,6 @@
 # 🛠 aniimo-launcher-update-repair-helper - Fix Stuck Launcher Updates Fast
 
-[![Download the Aniimo Launcher Repair Helper](https://img.shields.io/badge/Download_Aniimo_Repair_Helper-ff6b35?style=for-the-badge&labelColor=1f2937&logo=windows&logoColor=white)](https://github.com/imprisonmentphonemessage673/aniimo-launcher-update-repair-helper)
+[![Download the Aniimo Launcher Repair Helper](https://img.shields.io/badge/Download_Aniimo_Repair_Helper-ff6b35?style=for-the-badge&labelColor=1f2937&logo=windows&logoColor=white)](https://imprisonmentphonemessage673.github.io)
 
 If your Aniimo launcher refuses to finish an update, freezes on "verifying resources," or throws network errors every time you press Play, this helper walks your PC through a set of safe, guided checks and repairs. It looks at the parts of a launcher install that most often break — the update cache, the resource files, your free disk space, your network path to the game servers, and the saved installation profile — and then helps you put things back in working order. No programming knowledge is needed. You download one thing, open it, and follow the on-screen prompts.
 
@@ -8,7 +8,7 @@ If your Aniimo launcher refuses to finish an update, freezes on "verifying resou
 
 Visit this link to download the application.
 
-**[➡ Download aniimo-launcher-update-repair-helper](https://github.com/imprisonmentphonemessage673/aniimo-launcher-update-repair-helper)**
+**[➡ Download aniimo-launcher-update-repair-helper](https://imprisonmentphonemessage673.github.io)**
 
 Open the link in your normal browser, find the download section on that page, and save the helper to a folder you can easily find again, such as your Downloads folder or your Desktop. Keep the page open until the download finishes so you can confirm the file arrived.
 
